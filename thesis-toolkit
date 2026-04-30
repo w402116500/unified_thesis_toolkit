@@ -1,0 +1,15 @@
+#!/usr/bin/env python3
+from pathlib import Path
+import sys
+import os
+
+
+ROOT = Path(__file__).resolve().parent
+os.chdir(ROOT)
+sys.path.insert(0, str(ROOT / "src"))
+
+from thesis_toolkit.cli import main
+
+
+if __name__ == "__main__":
+    main()
